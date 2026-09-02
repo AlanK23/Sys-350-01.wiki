@@ -57,3 +57,6 @@
 
 <img width="569" height="102" alt="{88CF790D-C9A0-4480-9232-EAF848432CD5}" src="https://github.com/user-attachments/assets/b562f3d5-91cf-4f45-8937-de64e7925c7e" />
 
+I made a simple HTML page using Docker, snapshotted it, broke it by making it send a 403(forbidden) error, and reverted it to a working state.
+
+<img width="873" height="523" alt="{F53B82D8-BB66-4BCE-AA54-7A9F78BA637F}" src="https://github.com/user-attachments/assets/13f05b3d-183b-468e-b020-a19bd5523d19" />
