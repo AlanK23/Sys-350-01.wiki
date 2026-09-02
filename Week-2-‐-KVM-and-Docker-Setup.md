@@ -45,6 +45,7 @@
 # Docker
 
 ## 4. Lifecycle Management
+<img width="1288" height="421" alt="{734C1203-D678-4688-BA0B-8253F47A99AC}" src="https://github.com/user-attachments/assets/964a09e7-e028-4f49-999c-8f0931d52db1" />
 
 
 
