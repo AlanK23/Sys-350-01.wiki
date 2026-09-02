@@ -22,7 +22,9 @@
 
 ## 2. Ubuntu Server Lifecycle Management
 
+- Shutdown, start, and management of Ubuntu server
 
+<img width="554" height="201" alt="{258E6179-B15D-4E89-9300-FAA9857AEE62}" src="https://github.com/user-attachments/assets/eb458e04-0e80-4134-b8c4-1d96bad8d681" />
 
 ---
 
