@@ -68,10 +68,13 @@ I made a simple HTML page using Docker, snapshotted it, broke it by making it se
 
 # Reflection Questions
 
-**1. What did you like most about this exercise?**
-Michael - I liked making the ubuntu server. It was cool to set that up
+**1. What did you like most about this exercise?** <br>
+Michael - I liked making the ubuntu server. It was cool to set that up <br>
 Alan - 
 
-**2. What did you like the least?**
-Michael - Booting up the server was kind of a pain to understand, but we got that done eventually
+<br>
+<br>
+
+**2. What did you like the least?** <br>
+Michael - Booting up the server was kind of a pain to understand, but we got that done eventually <br>
 Alan - 
