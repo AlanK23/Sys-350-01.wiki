@@ -63,3 +63,15 @@
 I made a simple HTML page using Docker, snapshotted it, broke it by making it send a 403(forbidden) error, and reverted it to a working state.
 
 <img width="873" height="523" alt="{F53B82D8-BB66-4BCE-AA54-7A9F78BA637F}" src="https://github.com/user-attachments/assets/13f05b3d-183b-468e-b020-a19bd5523d19" />
+
+---
+
+# Reflection Questions
+
+**1. What did you like most about this exercise?**
+Michael - I liked making the ubuntu server. It was cool to set that up
+Alan - 
+
+**2. What did you like the least?**
+Michael - Booting up the server was kind of a pain to understand, but we got that done eventually
+Alan - 
