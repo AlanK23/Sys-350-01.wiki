@@ -1,7 +1,5 @@
 # TO DO LIST i think
 ---
-## Clean up Module 1 stuff
-- Run the Docker cleanup commands, then the libvirt/VM cleanup commands, then the verification commands — so your server is a blank slate.
 
 ## Build the Docker version of Nginx in Terraform
 
