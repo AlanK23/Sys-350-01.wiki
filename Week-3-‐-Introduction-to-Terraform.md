@@ -1,13 +1,4 @@
-# TO DO LIST i think
----
-
 Me and lab partner never really talked about who uses what port so we'll figure that out eventually later
-
-## Clean up your code and back it up
-
-- Run terraform fmt and terraform validate
-- Create a .gitignore (so state files and .tfvars never get committed)
-- git init, commit your .tf files, push to VM #3
 
 ---
 
@@ -272,6 +263,9 @@ output "vm_name" {
 # Git Version Control <br>
 Git repository initialized in the Terraform project directory. All .tf files and .gitignore committed with descriptive messages. Code pushed to a remote repository (VM #3 or GitHub). State file and .terraform/ directory excluded via .gitignore.
 
+<img width="1251" height="306" alt="{B793823E-C0E1-45B3-83D4-4C5049C6475B}" src="https://github.com/user-attachments/assets/d2b878dc-4474-4c35-b1f6-2c9430b30f5e" />
+
+Pushed to this github
 ---
 
 # Bugs/Fixes
