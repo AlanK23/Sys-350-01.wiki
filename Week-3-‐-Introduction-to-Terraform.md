@@ -1,15 +1,7 @@
 # TO DO LIST i think
 ---
 
-## Build the libvirt version of your VM in Terraform
-
-- New file main-libvirt.tf in its own folder
-- Copy in the libvirt provider block, student_name/vm_memory/vm_vcpu variables, and the network/pool/volume/domain resources + outputs
-- Run: terraform init → terraform plan → terraform apply → check virsh list --all → terraform destroy (then apply again)
-
-## Coordinate with your server partner
-
-- Agree on ports before you apply (they gave a scheme: student A gets 8080/2222, student B gets 8081/2223, etc.) so you don't collide.
+Me and lab partner never really talked about who uses what port so we'll figure that out eventually later
 
 ## Clean up your code and back it up
 
