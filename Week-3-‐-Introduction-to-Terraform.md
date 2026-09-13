@@ -280,3 +280,8 @@ Git repository initialized in the Terraform project directory. All .tf files and
 
 ---
 
+# Bugs/Fixes
+
+<img width="652" height="327" alt="{0F193FD4-EAC3-45CD-9F96-3EBD45880DBB}" src="https://github.com/user-attachments/assets/0a0b473f-0d29-41a1-91e1-4740a19b0568" />
+
+- I changed the security driver from selinux to none so that I would be allowed to apply my libvirt terraform config
