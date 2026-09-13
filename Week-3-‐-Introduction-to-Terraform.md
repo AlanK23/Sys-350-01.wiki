@@ -3,9 +3,6 @@
 
 ## Build the Docker version of Nginx in Terraform
 
-- Make a folder, create main.tf
-- Copy in the Docker provider block, the student_name variable, host_port variable, and the four resources (image, network, volume, container) + the output block
-- Put YOUR student name and an agreed-upon port in terraform.tfvars
 - Run: terraform init → terraform plan → terraform apply → check docker ps → terraform destroy (then apply again to prove it rebuilds)
 
 ## Build the libvirt version of your VM in Terraform
@@ -95,6 +92,12 @@ output "container_ip" {
   value = docker_container.web_server.network_data[0].ip_address
 }
 ```
+
+## Terraform apply
+
+<img width="1235" height="295" alt="{E7ED72E7-717B-4691-A9EE-FB3783B1528A}" src="https://github.com/user-attachments/assets/933636ff-b8cd-4882-9c6d-67b73ab19ae7" />
+
+<img width="1240" height="59" alt="{13ADAB5B-D670-442B-A46C-E5AB7746090B}" src="https://github.com/user-attachments/assets/83ac6873-aa59-4901-97ad-e8a86e2b4460" />
 
 ---
 
