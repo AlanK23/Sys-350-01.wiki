@@ -268,6 +268,12 @@ output "vm_name" {
 }
 ```
 
+## libvirt config up
+
+<img width="762" height="235" alt="{2635A686-5654-40FF-B7BF-0D47911E7505}" src="https://github.com/user-attachments/assets/9d0e6736-2545-4b09-be9e-159c346e3fa1" />
+
+<img width="593" height="91" alt="{D68FF600-24B0-4375-8933-F71575B0F4C9}" src="https://github.com/user-attachments/assets/6e039509-e88e-4288-b2b4-1b944f0a3228" />
+
 
 ---
 
@@ -278,7 +284,7 @@ Git repository initialized in the Terraform project directory. All .tf files and
 
 # Bugs/Fixes
 
-I got an error that went something like:
+When applying for the libvirt configuration, I got an error that went something like:
 
 ```
 Could not open '/var/lib/libvirt/images/ubuntu-base.qcow2': Permission denied
