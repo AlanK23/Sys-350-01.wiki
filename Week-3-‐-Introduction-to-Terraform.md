@@ -265,7 +265,8 @@ Git repository initialized in the Terraform project directory. All .tf files and
 
 <img width="1251" height="306" alt="{B793823E-C0E1-45B3-83D4-4C5049C6475B}" src="https://github.com/user-attachments/assets/d2b878dc-4474-4c35-b1f6-2c9430b30f5e" />
 
-Pushed to this github
+- Pushed to this github
+
 ---
 
 # Bugs/Fixes
