@@ -1,10 +1,6 @@
 # TO DO LIST i think
 ---
 
-## Build the Docker version of Nginx in Terraform
-
-- Run: terraform init → terraform plan → terraform apply → check docker ps → terraform destroy (then apply again to prove it rebuilds)
-
 ## Build the libvirt version of your VM in Terraform
 
 - New file main-libvirt.tf in its own folder
@@ -282,6 +278,10 @@ Git repository initialized in the Terraform project directory. All .tf files and
 
 # Bugs/Fixes
 
-<img width="572" height="287" alt="{0F193FD4-EAC3-45CD-9F96-3EBD45880DBB}" src="https://github.com/user-attachments/assets/0a0b473f-0d29-41a1-91e1-4740a19b0568" />
+I got an error that went something like:
 
-- I changed the security driver from selinux to none so that I would be allowed to apply my libvirt terraform config
+```
+Could not open '/var/lib/libvirt/images/ubuntu-base.qcow2': Permission denied
+```
+
+The fix was stopping and disabling the service **apparmor**
