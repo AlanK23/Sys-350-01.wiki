@@ -282,9 +282,11 @@ The fix was stopping and disabling the service **apparmor**
 
 
 ---
-Alan's Terraform Instructions
 
-main.tf
+# Alan's Terraform Instructions
+
+## main.tf
+
 ```hcl
 terraform {
   required_providers {
@@ -353,7 +355,9 @@ output "container_ip" {
   value = docker_container.web_server.network_data[0].ip_address
 }
 ```
-main-libvirt.tf
+
+## main-libvirt.tf
+
 ```hcl
 provider "libvirt" {
   uri = "qemu:///system"
@@ -513,48 +517,65 @@ output "vm_name" {
   value = libvirt_domain.ubuntu_server.name
 }
 ```
-Confirm the host is clear before applying
+
+## Confirm the host is clear before applying
+
 ```bash
 sudo ss -tlnp | grep 8081
 virsh pool-list --all
 virsh net-list --all
 ls -la /var/lib/libvirt/images/
 ```
-Set my variables
+
+## Set my variables
+
 ```bash
 nano terraform.tfvars
 ```
+
 ```hcl
 student_name = "alank"
 host_port    = 8081
 ```
-Initialize and apply
+
+## Initialize and apply
+
 ```bash
 terraform init
 terraform plan
 terraform apply
 ```
-Verify the Docker stack
+
+## Verify the Docker stack
+
 ```bash
 docker ps
 curl -I http://localhost:8081
 ```
-Verify the libvirt stack
+
+## Verify the libvirt stack
+
 ```bash
 virsh list --all
 virsh net-list --all
 virsh pool-list --all
 ```
-Confirm all resources are tracked in state
+
+## Confirm all resources are tracked in state
+
 ```bash
 terraform state list
 ```
-Demonstrate the destroy and apply cycle
+
+## Demonstrate the destroy and apply cycle
+
 ```bash
 terraform destroy -target=docker_container.web_server
 docker ps
 terraform apply -target=docker_container.web_server
 docker ps
+```
+
 ```
 .terraform/
 terraform.tfstate
@@ -568,12 +589,16 @@ override.tf.json
 *_override.tf
 *_override.tf.json
 ```
-Format and validate
+
+## Format and validate
+
 ```bash
 terraform fmt
 terraform validate
 ```
-Tear down
+
+## Tear down
+
 ```bash
 terraform destroy
 ```
