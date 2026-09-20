@@ -1,5 +1,33 @@
 # TO DO LIST
 
+**Setup**
+
+- Verify KVM + libvirtd, make /opt/images, download win2k25.qcow2 and win11.qcow2
+
+**Windows Server (windows-server/)**
+
+- Write main.tf, variables.tf, outputs.tf, terraform.tfvars
+- terraform init → plan → apply
+- Verify with virsh list --all, connect via Spice or RDP
+
+**Windows 11 (windows-client/)**
+
+- Same four files, pointed at win11.qcow2, vm_name = "client1"
+- Apply and confirm both VMs run at once
+
+**Teardown**
+
+- terraform destroy one directory, confirm the other survives
+- Copied qcow2 gone from /var/lib/libvirt/images/, original still in /opt/images/
+
+**Git**
+
+- .gitignore for .terraform/ and terraform.tfstate*
+- Init, commit, push sys350-infra to GitHub, confirm no state files
+
+**Screenshots**
+
+- Apply output, virsh list --all, Windows desktop, destroy + empty list, GitHub tree
 
 ---
 
