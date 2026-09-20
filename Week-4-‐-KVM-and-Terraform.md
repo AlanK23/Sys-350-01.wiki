@@ -48,7 +48,7 @@ libvirt_domain resource defines VM with correct name, memory, vcpu, cpu passthro
 
 
 ## Outputs and terraform.tfvars
-<a href='http://outputs.tf'>outputs.tf</a> defines vm_name and vnc_display outputs; terraform.tfvars sets student_name and other personal defaults
+href link for outputs.tf defines vm_name and vnc_display outputs; terraform.tfvars sets student_name and other personal defaults
 
 
 ## Deployment and Verification
