@@ -31,13 +31,21 @@
 # Variables and Student Isolation
 variables.tf defines student_name with regex validation, cpu_cores, ram_size, image_path, and vm_name with correct types and defaults
 
+<img width="625" height="639" alt="image" src="https://github.com/user-attachments/assets/476056b0-d3ba-4468-8aec-782eca3169d9" />
+
 
 # Disk Copy with terraform_data
 terraform_data resource copies qcow2 image from /opt/images/ into libvirt storage pool; destroy provisioner removes copied image
 
+<img width="968" height="298" alt="image" src="https://github.com/user-attachments/assets/f659bc1f-896d-48ed-b0dd-9787bcb34dab" />
+
 
 # Domain (VM) Configuration
 libvirt_domain resource defines VM with correct name, memory, vcpu, cpu passthrough, OS type, disk attachment, network interface, Spice graphics, and serial console
+
+<img width="811" height="797" alt="image" src="https://github.com/user-attachments/assets/1bf844f3-5d1f-402c-b259-57051a96fd2a" />
+
+<img width="611" height="841" alt="image" src="https://github.com/user-attachments/assets/440091f1-cd38-4c79-8111-21e27121160f" />
 
 
 # Outputs and terraform.tfvars
