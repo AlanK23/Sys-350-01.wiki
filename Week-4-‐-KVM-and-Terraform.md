@@ -1,14 +1,5 @@
 # TO DO LIST
 
-**Setup**
-
-- Verify KVM + libvirtd, make /opt/images, download win2k25.qcow2 and win11.qcow2
-
-**Windows Server (windows-server/)**
-
-- Write main.tf, variables.tf, outputs.tf, terraform.tfvars
-- terraform init → plan → apply
-- Verify with virsh list --all, connect via Spice or RDP
 
 **Windows 11 (windows-client/)**
 
@@ -33,6 +24,8 @@
 
 # Terraform Provider and Configuration
 **main.tf** contains terraform block with dmacvicar/libvirt provider (version ~> 0.9) and provider block with uri = qemu:///system
+
+<img width="516" height="281" alt="{A5F16309-1219-4C91-84A9-03255425FEE9}" src="https://github.com/user-attachments/assets/523736a8-d1ca-4091-ba31-512624edaedb" />
 
 
 # Variables and Student Isolation
