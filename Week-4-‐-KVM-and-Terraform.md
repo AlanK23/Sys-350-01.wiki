@@ -38,7 +38,7 @@ terraform init/plan/apply succeeds; VM boots and is accessible via Spice or RDP;
 
 <img width="528" height="139" alt="image" src="https://github.com/user-attachments/assets/30e79f57-6d7e-4d8f-ad6e-eace93642067" />
 
-- idk what dc1 is in comparison to alank-dc1
+- ignore dc1, it was a mistake I removed. 
 
 # GitHub Push
 sys350-infra/ repository pushed to GitHub with .gitignore excluding .terraform/ and terraform.tfstate; per-VM directories (windows-server, windows-client) are properly structured
