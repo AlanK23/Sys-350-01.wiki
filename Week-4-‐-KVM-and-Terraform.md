@@ -51,10 +51,18 @@ libvirt_domain resource defines VM with correct name, memory, vcpu, cpu passthro
 # Outputs and terraform.tfvars
 href link for outputs.tf defines vm_name and vnc_display outputs; terraform.tfvars sets student_name and other personal defaults
 
+<img width="589" height="136" alt="image" src="https://github.com/user-attachments/assets/41abe6b4-2979-485d-9c24-88884fa02ba9" />
+
+<img width="560" height="125" alt="image" src="https://github.com/user-attachments/assets/c78bbb63-c9c7-432d-8344-228c89298017" />
 
 # Deployment and Verification
 terraform init/plan/apply succeeds; VM boots and is accessible via Spice or RDP; terraform destroy cleans up all resources
 
+<img width="860" height="232" alt="image" src="https://github.com/user-attachments/assets/07a799e0-e75f-43ce-98dd-002a5b0583d8" />
+
+<img width="528" height="139" alt="image" src="https://github.com/user-attachments/assets/30e79f57-6d7e-4d8f-ad6e-eace93642067" />
+
+- idk what dc1 is in comparison to alank-dc1
 
 # GitHub Push
 sys350-infra/ repository pushed to GitHub with .gitignore excluding .terraform/ and terraform.tfstate; per-VM directories (windows-server, windows-client) are properly structured
