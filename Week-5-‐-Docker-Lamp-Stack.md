@@ -43,4 +43,4 @@ lamp-stack-terraform/ pushed to GitHub with .gitignore excluding .terraform/ and
 
 # POST LAB CHANGES
 
-I reenabled apparmor with: 
+I reenabled apparmor with: sudo status enable apparmor
