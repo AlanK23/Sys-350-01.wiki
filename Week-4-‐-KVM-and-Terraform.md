@@ -34,9 +34,9 @@ href link for outputs.tf defines vm_name and vnc_display outputs; terraform.tfva
 # Deployment and Verification
 terraform init/plan/apply succeeds; VM boots and is accessible via Spice or RDP; terraform destroy cleans up all resources
 
-<img width="860" height="232" alt="image" src="https://github.com/user-attachments/assets/07a799e0-e75f-43ce-98dd-002a5b0583d8" />
+<img width="561" height="127" alt="image" src="https://github.com/user-attachments/assets/33397fb4-1290-4b72-975c-fddd90cdcb42" />
 
-<img width="528" height="139" alt="image" src="https://github.com/user-attachments/assets/30e79f57-6d7e-4d8f-ad6e-eace93642067" />
+<img width="431" height="102" alt="image" src="https://github.com/user-attachments/assets/25bed099-4465-43ed-8b94-b4c274734765" />
 
 - ignore dc1, it was a mistake I removed. 
 
