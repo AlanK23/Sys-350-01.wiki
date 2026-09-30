@@ -38,7 +38,7 @@ terraform init/plan/apply succeeds; VM boots and is accessible via Spice or RDP;
 
 <img width="431" height="102" alt="image" src="https://github.com/user-attachments/assets/25bed099-4465-43ed-8b94-b4c274734765" />
 
-- ignore dc1, it was a mistake I removed. 
+<img width="375" height="115" alt="image" src="https://github.com/user-attachments/assets/4d715a9b-402f-4f3a-8574-dde28738c67b" />
 
 # GitHub Push
 sys350-infra/ repository pushed to GitHub with .gitignore excluding .terraform/ and terraform.tfstate; per-VM directories (windows-server, windows-client) are properly structured
