@@ -42,3 +42,5 @@ terraform init/plan/apply succeeds; VM boots and is accessible via Spice or RDP;
 
 # GitHub Push
 sys350-infra/ repository pushed to GitHub with .gitignore excluding .terraform/ and terraform.tfstate; per-VM directories (windows-server, windows-client) are properly structured
+
+- done
