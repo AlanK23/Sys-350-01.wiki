@@ -39,6 +39,8 @@ terraform init/plan/apply succeeds; all containers running; curl returns success
 # GitHub Push
 lamp-stack-terraform/ pushed to GitHub with .gitignore excluding .terraform/ and terraform.tfvars
 
+- done
+
 ---
 
 # POST LAB CHANGES
