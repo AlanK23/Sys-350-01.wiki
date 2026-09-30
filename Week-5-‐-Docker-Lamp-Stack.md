@@ -35,6 +35,7 @@ terraform init/plan/apply succeeds; all containers running; curl returns success
 
 <img width="859" height="440" alt="image" src="https://github.com/user-attachments/assets/1d0bc276-ef56-42fe-b0eb-9a0472eaea33" />
 
+<img width="655" height="58" alt="{E3122641-38B8-46BC-8EED-748AB373BE32}" src="https://github.com/user-attachments/assets/9fe4ca51-ed91-4a5d-93a8-5c7ee444d7ee" />
 
 # GitHub Push
 lamp-stack-terraform/ pushed to GitHub with .gitignore excluding .terraform/ and terraform.tfvars
