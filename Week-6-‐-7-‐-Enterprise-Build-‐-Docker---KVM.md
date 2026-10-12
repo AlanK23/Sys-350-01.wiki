@@ -30,6 +30,10 @@ Screenshots prove each required container is up AND functional (not just docker 
 
 <img width="400" height="350" alt="image" src="https://github.com/user-attachments/assets/8b1db89c-af42-41e7-9eb7-fefe57d4aace" />
 
+<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/903f3fe1-4bf8-4618-824a-569b61abdbbc" />
+
+<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/cc135669-4173-4286-a6ac-fbe9f2363b61" />
+
 
 
 
