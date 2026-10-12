@@ -69,11 +69,26 @@ k > v              ->  k => v
 # Docker Networks
 3 bridge networks created with student_name prefix
 
+<img width="458" height="89" alt="image" src="https://github.com/user-attachments/assets/f0082e45-3c33-45a1-9d10-282ec46bd12c" />
+
+
 # Docker Containers
 8 containers running (6 required + 2 self-hosted) with correct images, ports in assigned range, and student_name prefix
 
+<img width="844" height="183" alt="image" src="https://github.com/user-attachments/assets/190f63b5-9c90-4b7a-93b7-9f02d2f790c3" />
+
+
 # Container Functionality Screenshots
 Screenshots prove each required container is up AND functional (not just docker ps)
+
+<img width="607" height="553" alt="image" src="https://github.com/user-attachments/assets/9c967e7c-9a2a-42f3-b193-b228be2de5f2" />
+
+<img width="415" height="342" alt="image" src="https://github.com/user-attachments/assets/4b8b90bb-4a99-4d15-8165-8c14c4c6bd7f" />
+
+<img width="346" height="273" alt="image" src="https://github.com/user-attachments/assets/8b1db89c-af42-41e7-9eb7-fefe57d4aace" />
+
+
+
 
 # Network Isolation
 Containers on different Docker networks cannot communicate
