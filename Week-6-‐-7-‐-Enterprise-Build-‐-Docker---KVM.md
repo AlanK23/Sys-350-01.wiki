@@ -88,3 +88,5 @@ NextTerm running on Ubuntu VM, active SSH and RDP connections shown
 
 # Git Repository
 One project directory present, .gitignore correct, README includes redacted tfvars example, screenshots included
+
+https://github.com/AlanK23/Sec-350-01/tree/main/week67/mmehl-enterprise 
