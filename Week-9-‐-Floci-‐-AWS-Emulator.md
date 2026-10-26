@@ -1,8 +1,15 @@
 # floci Installation (Lesson 2)
 docker-compose.yml (or docker run) starts the floci/floci image with ports 4566 and 7001 mapped and the Docker socket mounted
 
+<img width="846" height="49" alt="image" src="https://github.com/user-attachments/assets/d4d921ca-fa44-428d-9972-5bc4ce06ab22" />
+<img width="841" height="338" alt="image" src="https://github.com/user-attachments/assets/742ea9be-0b1c-4158-9cc9-8aa6808b4b0f" />
+<img width="846" height="31" alt="image" src="https://github.com/user-attachments/assets/96d769a9-c32e-4351-8510-e4633fc33148" />
+
 # Terraform Provider Configuration (Lesson 3)
 <a href='http://main.tf/</a> contains the terraform block with the hashicorp/aws provider (~> 5.0) and a provider block pointing all endpoints at localhost:4566
+
+<img width="385" height="491" alt="image" src="https://github.com/user-attachments/assets/8fb42d38-22f5-4859-a673-2ef92dcee297" />
+<img width="562" height="227" alt="image" src="https://github.com/user-attachments/assets/dbf33cc5-19a7-4ec6-a9ff-f350f29cadb2" />
 
 # S3 Static Website (Lesson 4)
 Bucket with versioning and website hosting; site/index.html and site/error.html on disk and uploaded with aws_s3_object
