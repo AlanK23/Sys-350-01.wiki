@@ -14,8 +14,15 @@ docker-compose.yml (or docker run) starts the floci/floci image with ports 4566 
 # S3 Static Website (Lesson 4)
 Bucket with versioning and website hosting; site/index.html and site/error.html on disk and uploaded with aws_s3_object
 
+<img width="490" height="335" alt="image" src="https://github.com/user-attachments/assets/a8728a68-59df-4696-a06f-fb70b54f1cf0" />
+
+- This is all 3 in 1 screenshot
+
 # DynamoDB, Lambda, and IAM (Lesson 5)
 CourseItems table, zipped lambda_function.py, aws_lambda_function items-api, and the IAM trust role it assumes
+
+<img width="410" height="454" alt="image" src="https://github.com/user-attachments/assets/4971ebf5-639d-4024-a87b-9458b002b86c" />
+<img width="478" height="140" alt="image" src="https://github.com/user-attachments/assets/bc42720f-069e-4259-9109-cb8791f75ef0" />
 
 # EC2 Instances (Lesson 6)
 <a href='http://data.aws/</a>_ami Amazon Linux 2023 lookup, web security group, t3.micro instance, key pair, and SSH login as root
