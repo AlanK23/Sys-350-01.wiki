@@ -27,8 +27,15 @@ CourseItems table, zipped lambda_function.py, aws_lambda_function items-api, and
 # EC2 Instances (Lesson 6)
 <a href='http://data.aws/</a>_ami Amazon Linux 2023 lookup, web security group, t3.micro instance, key pair, and SSH login as root
 
+<img width="398" height="635" alt="image" src="https://github.com/user-attachments/assets/01169e5e-c18c-4cc1-8683-610428529a06" />
+<img width="784" height="58" alt="image" src="https://github.com/user-attachments/assets/980b8047-97d9-400d-abe1-af73a6f40eb1" />
+<img width="852" height="255" alt="image" src="https://github.com/user-attachments/assets/9aed0dbb-ce8c-4926-8f69-98be137d1859" />
+<img width="842" height="319" alt="image" src="https://github.com/user-attachments/assets/750f118b-1284-46b0-9cca-48c6a8ef70f3" />
+
 # RDS Database (Lesson 7)
 aws_db_instance postgres 16.3 that reaches available, outputs its endpoint, and answers a real psql query
+
+
 
 # PHP + Apache with user_data (Lesson 8)
 aws_instance php whose user_data installs httpd and PHP, writes index.php, starts the services, and serves the page
