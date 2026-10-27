@@ -35,16 +35,27 @@ CourseItems table, zipped lambda_function.py, aws_lambda_function items-api, and
 # RDS Database (Lesson 7)
 aws_db_instance postgres 16.3 that reaches available, outputs its endpoint, and answers a real psql query
 
-
+<img width="337" height="258" alt="image" src="https://github.com/user-attachments/assets/8526f8ad-aff9-42de-9f04-fc257afbe258" />
+<img width="849" height="197" alt="image" src="https://github.com/user-attachments/assets/b9ab0065-a773-477f-9884-ec881a6147b4" />
+<img width="789" height="177" alt="image" src="https://github.com/user-attachments/assets/da362d75-6e99-4ab0-97b5-30530c1bec19" />
 
 # PHP + Apache with user_data (Lesson 8)
 aws_instance php whose user_data installs httpd and PHP, writes index.php, starts the services, and serves the page
 
+<img width="548" height="370" alt="image" src="https://github.com/user-attachments/assets/f0ac6847-437c-4e7c-b210-8f49a415a37a" />
+<img width="851" height="74" alt="image" src="https://github.com/user-attachments/assets/f20e002f-75f2-443b-8eea-4b336340179c" />
+<img width="776" height="495" alt="image" src="https://github.com/user-attachments/assets/2f19c46c-a613-4a63-a838-c1366710347d" />
+<img width="561" height="64" alt="image" src="https://github.com/user-attachments/assets/dddd151b-e800-4160-bce3-62451ee32a91" />
+
 # Cumulative Configuration and Cleanup
 Lessons 3-8 accumulate into one <a href='http://main.tf/</a>; terraform destroy removes everything
 
+<img width="445" height="56" alt="image" src="https://github.com/user-attachments/assets/e6843f1f-2597-4664-a5e9-d748c6b10fbb" />
+
 # Service Verification Screenshots
 Screenshots of terminal output proving the floci services are running, captured from the student's own environment
+
+<img width="847" height="446" alt="image" src="https://github.com/user-attachments/assets/96186463-7d99-4be1-8dad-591ce9948984" />
 
 # GitHub Submission
 The finished lab is pushed to a GitHub repository and the student provides a direct link to that repository with the Terraform code
