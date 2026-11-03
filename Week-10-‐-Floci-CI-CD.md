@@ -75,3 +75,13 @@ Opens a feature branch off cicd-floci, reads the plan-only pull request run, and
 # Deliverables (Lesson 7)
 Repo URL on branch cicd-floci, one red run screenshot, the final green run screenshot, and a short reflection
 
+https://github.com/AlanK23/Sec-350-01/tree/cicd-floci 
+
+<img width="337" height="129" alt="image" src="https://github.com/user-attachments/assets/bcf33042-e8ee-4de1-9c4a-be0ed1a04643" />
+<img width="380" height="445" alt="image" src="https://github.com/user-attachments/assets/ac23bf0e-4ea5-4ec8-8a27-ab02173a989b" />
+<img width="338" height="124" alt="image" src="https://github.com/user-attachments/assets/dbdb883a-004a-43d4-928f-3f15d11f0af2" />
+<img width="384" height="517" alt="image" src="https://github.com/user-attachments/assets/2c98aaa4-da60-4ac1-8626-58ed2266a661" />
+
+---
+
+This was an interesting lab. It showed me how to see if configuration files can break and it can show what part of the file breaks which is real cool. I got to understand where to see failed github pushes and look through to examine the cause of fail, and then ultimately revert the push and push a fixed version
