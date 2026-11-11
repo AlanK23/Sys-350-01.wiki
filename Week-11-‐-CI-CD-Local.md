@@ -2,10 +2,10 @@
 Reworked main.tf and terraform.tfvars that define the dockur stack: docker provider, student-prefixed networks, gitea and apache service containers, two Windows VM containers (win11 and win2025) with /dev/kvm and /dev/net/tun devices, CAP_NET_ADMIN, /storage volumes, distinct rdp_port and viewer_port, and the windows_containers output. terraform init and terraform validate pass locally.
 
 <img width="470" height="39" alt="image" src="https://github.com/user-attachments/assets/3aaf9835-3343-4bfa-a850-eae920ac9dcc" />
-<img width="391" height="364" alt="image" src="https://github.com/user-attachments/assets/868b7ee2-0f2c-420b-827a-cf6368072970" />
 <img width="321" height="131" alt="image" src="https://github.com/user-attachments/assets/feebe6e4-a6ea-406e-9b14-9237bc51cb3e" />
 <img width="488" height="371" alt="image" src="https://github.com/user-attachments/assets/a88c4070-81d6-4cb8-a7a7-978955328dd4" />
 
+- This shows the docker stack (with /dev/kvm, and /dev/net/tun), and the configuration being validated
 
 # Workflow, Runner, and Pipeline
 Private GitHub repo on branch cicd-enterprise with .github/workflows/cicd.yml, a registered self-hosted runner (label local) on the lab host, the service-images.yaml manifest, policies/check.sh, tests/smoke.sh, and ci/github-services.tfvars. The check job runs fmt, init, validate, plan, and policy on ubuntu-latest; services-test applies and destroys gitea and apache on ubuntu-latest; deploy runs gated apply and smoke on [self-hosted, local] with clean: false. PR runs check only; push runs deploy behind the enterprise-build environment approval gate.
@@ -15,6 +15,7 @@ Private GitHub repo on branch cicd-enterprise with .github/workflows/cicd.yml, a
 <img width="596" height="551" alt="image" src="https://github.com/user-attachments/assets/2f4fadbe-d824-4502-a273-758f3f7fde47" />
 <img width="358" height="212" alt="image" src="https://github.com/user-attachments/assets/b8e10c59-d8ea-464a-b83b-e2d3cb561b0b" />
 
+- These are of the Runner being set up, the check job being pushed with all checks green, and the runner being seen in github
 
 # Red Runs, Policy Log, and Green Run
 Evidence of the ladder of runs: the broken-config run whose fmt, validate, and plan stages pass while the policy stage fails with named violations, at least one other red run (formatting, validation, queued-forever runner, or sabotage) with the failed-step log visible, and the final green run through approval and smoke tests with boot or service evidence attached.
@@ -29,16 +30,17 @@ https://github.com/Michaelfoop/sys350-cicd-enterprise/actions/runs/42856662785
 https://github.com/Michaelfoop/sys350-cicd-enterprise/actions/runs/42858536758
 https://github.com/Michaelfoop/sys350-cicd-enterprise/actions/runs/42945038429
 
+- This shows evidence of ladder runs, like broken configs that passed the fmt, validate, and plan stages, a red run with a failed-step log, and a final green run through approval and smoek tests
+
 # Writing Quality and Sabotage Reflection
 The repository README or journal entries and the sabotage reflection (three to five sentences) demonstrate correct grammar, proper punctuation, accurate spelling, consistent capitalization of technical terms (Terraform, HCL, Docker, GitHub Actions, qcow2, dockur, KVM, RDP), clear and concise sentence structure, logical organization, and a professional tone appropriate for a technical audience.
 
 
-
-I think maybe the apply will turn red maybe. either that or policy tests, since those 2 are the most likely to fail or become red
+I made a prediction about a new push with some faults in it. "I think maybe the apply will turn red maybe. either that or policy tests, since those 2 are the most likely to fail or become red"
 <img width="287" height="356" alt="image" src="https://github.com/user-attachments/assets/3f23a133-44c8-4ef6-af86-979d8f6f2046" />
 <img width="766" height="84" alt="image" src="https://github.com/user-attachments/assets/fb49a086-5cd4-4bc8-8e3a-86206f0e61b5" />
 
-
+- As I can see, I was half right. It wasn't the policy tests, but the validation that failed. Also the cleanup has an X on it
 
 
 Job | What turned red | Why
