@@ -1,8 +1,8 @@
 # Dockur Terraform Stack
 Reworked main.tf and terraform.tfvars that define the dockur stack: docker provider, student-prefixed networks, gitea and apache service containers, two Windows VM containers (win11 and win2025) with /dev/kvm and /dev/net/tun devices, CAP_NET_ADMIN, /storage volumes, distinct rdp_port and viewer_port, and the windows_containers output. terraform init and terraform validate pass locally.
 
-<img width="470" height="39" alt="image" src="https://github.com/user-attachments/assets/3aaf9835-3343-4bfa-a850-eae920ac9dcc" />
-<img width="321" height="131" alt="image" src="https://github.com/user-attachments/assets/feebe6e4-a6ea-406e-9b14-9237bc51cb3e" />
+<img width="470" height="39" alt="image" src="https://github.com/user-attachments/assets/3aaf9835-3343-4bfa-a850-eae920ac9dcc" /> <br>
+<img width="321" height="131" alt="image" src="https://github.com/user-attachments/assets/feebe6e4-a6ea-406e-9b14-9237bc51cb3e" /> <br>
 <img width="488" height="371" alt="image" src="https://github.com/user-attachments/assets/a88c4070-81d6-4cb8-a7a7-978955328dd4" />
 
 - This shows the docker stack (with /dev/kvm, and /dev/net/tun), and the configuration being validated
@@ -36,7 +36,7 @@ https://github.com/Michaelfoop/sys350-cicd-enterprise/actions/runs/42945038429
 The repository README or journal entries and the sabotage reflection (three to five sentences) demonstrate correct grammar, proper punctuation, accurate spelling, consistent capitalization of technical terms (Terraform, HCL, Docker, GitHub Actions, qcow2, dockur, KVM, RDP), clear and concise sentence structure, logical organization, and a professional tone appropriate for a technical audience.
 
 
-I made a prediction about a new push with some faults in it. "I think maybe the apply will turn red maybe. either that or policy tests, since those 2 are the most likely to fail or become red"
+- I made a prediction about a new push with some faults in it. "I think maybe the apply will turn red maybe. either that or policy tests, since those 2 are the most likely to fail or become red"
 <img width="287" height="356" alt="image" src="https://github.com/user-attachments/assets/3f23a133-44c8-4ef6-af86-979d8f6f2046" />
 <img width="766" height="84" alt="image" src="https://github.com/user-attachments/assets/fb49a086-5cd4-4bc8-8e3a-86206f0e61b5" />
 
