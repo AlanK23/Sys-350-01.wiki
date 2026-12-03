@@ -22,6 +22,9 @@ build-domain.yml runs against hosts: dc with gather_facts: false and follows the
 # Join the Client (join-domain.yml)
 join-domain.yml runs against hosts: windows_clients with gather_facts: false and follows the join order: rename to client with registered reboot, point client DNS at {{ dc_ip }} before any domain task, join with microsoft.ad.membership (dns_domain_name, domain_admin_user UPN, domain_admin_password, state: domain, reboot: false), reboot explicitly with win_reboot reboot_timeout: 1200, and verify PartOfDomain with a PowerShell assertion. First run reports changed on the join; a second run reports ok.
 
+<img width="851" height="197" alt="image" src="https://github.com/user-attachments/assets/be29c91a-52d4-4243-850f-67dc5969ef4a" />
+
+
 # End-to-End Verification and Smoke Evidence
 The one-command loop from the lab appendix runs end to end and is evidenced: terraform apply writes inventory.ini, build-domain.yml promotes the DC, join-domain.yml joins the client, and tests/smoke.sh <student> vms passes. Supporting checks (ansible windows -m win_ping, the verification tasks, or virsh/virt-viewer screenshots of the joined client) confirm the DC and client on 192.168.122.20/21.
 
