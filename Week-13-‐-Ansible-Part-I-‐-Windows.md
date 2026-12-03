@@ -23,16 +23,38 @@ build-domain.yml runs against hosts: dc with gather_facts: false and follows the
 join-domain.yml runs against hosts: windows_clients with gather_facts: false and follows the join order: rename to client with registered reboot, point client DNS at {{ dc_ip }} before any domain task, join with microsoft.ad.membership (dns_domain_name, domain_admin_user UPN, domain_admin_password, state: domain, reboot: false), reboot explicitly with win_reboot reboot_timeout: 1200, and verify PartOfDomain with a PowerShell assertion. First run reports changed on the join; a second run reports ok.
 
 <img width="851" height="197" alt="image" src="https://github.com/user-attachments/assets/be29c91a-52d4-4243-850f-67dc5969ef4a" />
+<img width="854" height="166" alt="image" src="https://github.com/user-attachments/assets/3bdc9303-a6db-4450-8691-a2c756618ee6" />
 
 
 # End-to-End Verification and Smoke Evidence
 The one-command loop from the lab appendix runs end to end and is evidenced: terraform apply writes inventory.ini, build-domain.yml promotes the DC, join-domain.yml joins the client, and tests/smoke.sh <student> vms passes. Supporting checks (ansible windows -m win_ping, the verification tasks, or virsh/virt-viewer screenshots of the joined client) confirm the DC and client on 192.168.122.20/21.
 
+<img width="371" height="158" alt="image" src="https://github.com/user-attachments/assets/22283d31-f869-43bf-a6e9-a43c7e79ef00" />
+
+
 # Screenshot Evidence of Key Stages
 Screenshots or terminal captures included in the submission showing progress at the key stages of the lab, not just a final state. At minimum: (1) terraform apply generating ansible/inventory.ini, (2) win_ping/ad-hoc first contact, (3) build-domain.yml promotion output, (4) join-domain.yml join output, and (5) the final joined client or smoke test result. Each screenshot is labeled or captioned with the stage it represents.
 
+## Stage 1 - terraform apply generates ansible/inventory.ini
+<img width="848" height="167" alt="image" src="https://github.com/user-attachments/assets/d95ecade-490f-4ef5-b972-1144d7d10feb" />
+
+## Stage 2 - First contact: win_ping returns pong for the dc and the client
+<img width="847" height="173" alt="image" src="https://github.com/user-attachments/assets/e7b71d1f-b383-430d-adc7-ff5ffc129828" />
+
+## Stage 3 - build-domain.yml promotes the DC to mmehl.local
+<img width="847" height="227" alt="image" src="https://github.com/user-attachments/assets/289e253e-22bc-4401-821b-54730d5136c5" />
+
+## Stage 4 - join-domain.yml joins the client (changed on run 1, ok on run 2)
+<img width="851" height="197" alt="image" src="https://github.com/user-attachments/assets/be29c91a-52d4-4243-850f-67dc5969ef4a" />
+<img width="854" height="166" alt="image" src="https://github.com/user-attachments/assets/fbcbb9fb-d800-40ff-9827-87e8b37e59a0" />
+
+## Stage 5 - The smoke test passes all 9 checks
+<img width="371" height="158" alt="image" src="https://github.com/user-attachments/assets/22283d31-f869-43bf-a6e9-a43c7e79ef00" />
+
 # Direct Link to Lab Code
 A direct, clickable link to the repository (or remote) containing this lab's code is provided in the submission. The link opens the repo root or the relevant directory (ansible-lab/ or ansible/) and the repository contains <a href='http://main.tfLinks[ to an external site.]([http://main.tf/)'>main.tf](http://main.tf/)'%3Emain.tf)</a>, terraform.tfvars, ansible/build-domain.yml, ansible/join-domain.yml, ansible/group_vars/, ansible/host_vars/, and .gitignore (with ansible/inventory.ini excluded). The link is shared such that the grader can open it without requesting access.
+
+https://github.com/AlanK23/Sys-350-01/tree/main/week14 
 
 # Writing Quality
 All written entries in the journal or report for this lab demonstrate correct grammar, proper punctuation, accurate spelling, consistent capitalization of technical terms (Ansible, WinRM, PowerShell, Active Directory, Terraform, KVM, playbook, inventory, <a href='http://microsoft.adLinks[ to an external site.]([http://microsoft.ad/)'>microsoft.ad](http://microsoft.ad/)'%3Emicrosoft.ad)</a>, ansible.windows), clear and concise sentence structure, logical paragraph organization, and a professional tone appropriate for a technical audience.
